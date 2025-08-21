@@ -39,7 +39,7 @@ class Parser
 
     private static function visit($path, $visitor)
     {
-        $parser = (new \PhpParser\ParserFactory)->create(\PhpParser\ParserFactory::PREFER_PHP7);
+        $parser = (new \PhpParser\ParserFactory)->createForHostVersion();
 
         $traverser = new \PhpParser\NodeTraverser;
         $traverser->addVisitor(new \PhpParser\NodeVisitor\NameResolver);
