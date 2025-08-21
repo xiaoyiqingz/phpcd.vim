@@ -11,9 +11,9 @@
     },
     "require": {
         "psr/log": "^1.0",
-        "lvht/msgpack-rpc": "master-dev",
+        "lvht/msgpack-rpc": "dev-master",
         "monolog/monolog": "^1.20",
-        "roave/better-reflection": "^5.0"
+        "roave/better-reflection": "^6.0"
     },
     "config": {
       "classmap-authoritative": true
